@@ -1,2 +1,3 @@
-# password_checker
-Simple program built in Python that evaluates the strength of a password
+# PassGuardian
+A simple yet effective Python program that evaluates the strength of a password based on length, 
+character variety, and complexity rules.
